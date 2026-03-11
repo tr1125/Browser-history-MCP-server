@@ -1,0 +1,15 @@
+from __future__ import annotations
+
+INVALID_INPUT = "invalid_input"
+NOT_A_DIRECTORY = "not_a_directory"
+NOT_A_GIT_REPO = "not_a_git_repo"
+DEST_NOT_DIR = "dest_not_directory"
+DEST_NOT_EMPTY = "dest_dir_not_empty"
+CMD_TIMEOUT = "command_timeout"
+CMD_FAILED = "command_failed"
+GH_NOT_CONFIGURED = "gh_not_configured"
+EMAIL_CONFIG_MISSING = "email_config_missing"
+EMAIL_SEND_FAILED = "email_send_failed"
+BRANCH_DETECT_FAILED = "branch_detect_failed"
+ON_BASE_BRANCH = "on_base_branch"
+BROWSER_HISTORY_ERROR = "browser_history_error"
